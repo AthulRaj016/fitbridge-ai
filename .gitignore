@@ -244,3 +244,28 @@ data/exports/
 
 # Local credentials directory
 secrets/
+
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Private credentials
+.env
+config/
+client_secret*.json
+credentials.json
+token.json
+
+# Private health data
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE settings
+.vscode/
