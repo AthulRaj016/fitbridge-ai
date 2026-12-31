@@ -221,3 +221,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# ==========================================
+# FitBridge AI - Security and Privacy
+# ==========================================
+
+# Google OAuth credentials and tokens
+credentials.json
+client_secret*.json
+token.json
+token*.json
+
+# Additional environment files
+.env.*
+!.env.example
+
+# Private health data
+data/raw/
+data/private/
+data/exports/
+
+# Local credentials directory
+secrets/
