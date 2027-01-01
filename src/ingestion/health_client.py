@@ -77,9 +77,10 @@ class GoogleHealthClient:
     def get_data(
         self,
         data_type,
-        page_size=100,
-        max_pages=100
-    ):
+        page_size=1000,
+        max_pages=100,
+        filter_expression=None
+):
 
         """Retrieve paginated health records."""
 
@@ -96,6 +97,9 @@ class GoogleHealthClient:
         while page_number < max_pages:
 
             params = {"pageSize": page_size}
+
+            if filter_expression:
+                params["filter"] = filter_expression
 
             if page_token:
                 params["pageToken"] = page_token
