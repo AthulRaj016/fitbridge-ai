@@ -269,3 +269,8 @@ data/
 
 # IDE settings
 .vscode/
+
+# Local profiling reports and logs
+schema_report.txt
+logs/
+*.log
